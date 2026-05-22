@@ -1,0 +1,303 @@
+/* App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+
+  background-size: cover;
+
+  background-position: center;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
+
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+  width: 100%;
+
+  max-width: 800px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.heading {
+
+  font-size: 40px;
+
+  color: white;
+
+  text-shadow: 2px 2px 10px black;
+}
+
+.logout-btn {
+
+  padding: 12px 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    #ff416c,
+    #ff4b2b
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+}
+
+.logout-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+/* ================= INPUT BOX ================= */
+
+.input-box {
+
+  width: 100%;
+
+  max-width: 800px;
+
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.input-box input {
+
+  flex: 1;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  outline: none;
+
+  font-size: 16px;
+
+  backdrop-filter: blur(10px);
+
+  background: rgba(255, 255, 255, 0.2);
+
+  color: white;
+}
+
+.input-box input::placeholder {
+  color: #eee;
+}
+
+.add-btn {
+
+  padding: 15px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    #00c853,
+    #64dd17
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+/* ================= TODO LIST ================= */
+
+.todo-list {
+
+  width: 100%;
+
+  max-width: 800px;
+
+  list-style: none;
+}
+
+
+
+/* ================= TODO ITEM ================= */
+
+.todo-item {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 18px;
+
+  margin-bottom: 15px;
+
+  border-radius: 15px;
+
+  backdrop-filter: blur(10px);
+
+  background: rgba(255, 255, 255, 0.15);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  color: white;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* ================= TODO TEXT ================= */
+
+.todo-text {
+
+  font-size: 18px;
+
+  font-weight: 500;
+}
+
+.completed {
+
+  text-decoration: line-through;
+
+  opacity: 0.6;
+}
+
+
+
+/* ================= BUTTON GROUP ================= */
+
+.btn-group {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+
+
+/* ================= COMPLETE BUTTON ================= */
+
+.complete-btn {
+
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    #2196f3,
+    #00bcd4
+  );
+
+  color: white;
+
+  font-weight: bold;
+}
+
+.complete-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+/* ================= DELETE BUTTON ================= */
+
+.delete-btn {
+
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    #ff1744,
+    #ff5252
+  );
+
+  color: white;
+
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+/* Green Smooth Background */
+
+.container {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background: linear-gradient(
+    to right,
+    #333938,
+    #d1dcd5
+  );
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
